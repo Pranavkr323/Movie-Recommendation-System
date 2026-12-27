@@ -21,6 +21,11 @@ The application uses movie metadata, text vectorization, and a precomputed simil
 
 ![Home Screen](screenshots/home.png)
 
+## 🚀 Live Demo
+
+**Try the application:** [Movie Recommendation System](https://pranavkr323-movie-recommendation-system-app-zork52.streamlit.app/)
+
+Explore the application by selecting a movie and getting five similar movie recommendations with their posters.
 
 ## 🛠️ Tech Stack
 
